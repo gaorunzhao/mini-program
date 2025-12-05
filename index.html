@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>餐厅首页</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- 顶部两个按钮 -->
+    <div class="top-buttons">
+      <button class="big-btn cook-btn">
+        <div class="icon"></div>
+        <div class="text">做菜</div>
+      </button>
+      <button class="big-btn order-btn">
+        <div class="icon"></div>
+        <div class="text">点菜</div>
+      </button>
+    </div>
+
+    <!-- 中间信息卡片 -->
+    <div class="info-cards">
+
+      <div class="card">
+        <div class="card-text">
+          餐厅开业<span id="open-days">0</span>天
+        </div>
+        <div class="card-icon home-icon"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-text" id="today-text">
+          今天是
+        </div>
+        <div class="card-icon calendar-icon"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-text">
+          厨房评级：
+          <span id="rating-stars" class="stars"></span>
+        </div>
+        <div class="card-icon trophy-icon"></div>
+      </div>
+    </div>
+
+    <!-- 底部导航 -->
+    <nav class="tab-bar">
+      <div class="tab-item active">
+        <div class="tab-icon home-tab"></div>
+        <div class="tab-text">首页</div>
+      </div>
+      <div class="tab-item">
+        <div class="tab-icon dish-tab"></div>
+        <div class="tab-text">点菜</div>
+      </div>
+      <div class="tab-item">
+        <div class="tab-icon menu-tab"></div>
+        <div class="tab-text">食谱</div>
+      </div>
+      <div class="tab-item">
+        <div class="tab-icon mine-tab"></div>
+        <div class="tab-text">我的</div>
+      </div>
+    </nav>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
